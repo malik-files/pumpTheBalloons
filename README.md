@@ -1,6 +1,6 @@
 # Pump The Balloons
 
-![Image showing the balloon at the start and end of game and the pop image]()
+![Image showing the balloon at the start and end of game and the pop image](pumpTheBalloonsImage.png)
 
 Pump The Balloons is an interactive physical computing game built for a Tangible & Physical Computing practical at the University of St Andrews. The player holds a BBC Micro:bit and shakes it to "pump" a virtual balloon shown on screen, trying to pop as many balloons as possible in 60 seconds. Harder shakes inflate the balloon faster, and each balloon has a randomly assigned popping point. When one pops, the controller plays a sound and shows an explosion on its LED display, while the screen shows an explosion over the balloon before a new one appears. The game ends when the timer runs out, and the player can check their score with a button press on the controller.
 
